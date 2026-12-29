@@ -1,0 +1,158 @@
+# =============================================================
+#  UltraRealism Shaders — en_US.lang
+#  Iris settings menu labels and tooltips
+# =============================================================
+
+# ---- Screens ------------------------------------------------
+screen.Shadows=Shadow Settings
+screen.Lighting=Lighting & AO
+screen.Reflections=Reflections
+screen.Water=Water & Rain
+screen.Sky=Sky & Atmosphere
+screen.Clouds=Clouds
+screen.Volumetrics=Volumetrics & Fog
+screen.Bloom=Bloom & Glow
+screen.MotionDOF=Motion Blur & DOF
+screen.TAA=Temporal Anti-Aliasing
+screen.ColorGrade=Color Grading
+screen.LensEffects=Lens Effects
+screen.Animation=Wind & Animation
+screen.Special=Special Effects
+screen.Performance=Performance
+
+# ---- Master -------------------------------------------------
+option.QUALITY_PRESET=Quality Preset
+option.TONE_MAPPING=Tone Mapping
+option.AUTO_EXPOSURE=Auto Exposure
+slider.EXPOSURE=Exposure
+
+# ---- Shadows ------------------------------------------------
+option.SHADOW_QUALITY=Shadow Resolution
+slider.SHADOW_DISTANCE=Shadow Distance
+slider.SHADOW_SOFTNESS=Shadow Softness
+option.SHADOW_PCF=Soft Shadows (PCF)
+option.SHADOW_PCSS=Contact-Hardening (PCSS)
+option.COLORED_SHADOWS=Colored Shadows
+slider.SHADOW_BIAS=Shadow Bias
+
+# ---- Lighting -----------------------------------------------
+slider.SUNLIGHT_STRENGTH=Sun Intensity
+slider.AMBIENT_STRENGTH=Ambient Light
+slider.BLOCKLIGHT_STRENGTH=Block Light Intensity
+slider.BLOCKLIGHT_TEMP=Block Light Color Temp (K)
+option.PBR_ENABLED=PBR (LabPBR)
+option.SSAO_ENABLED=Ambient Occlusion
+option.SSAO_QUALITY=AO Quality
+slider.SSAO_STRENGTH=AO Strength
+slider.SSAO_RADIUS=AO Radius
+
+# ---- Reflections --------------------------------------------
+option.SSR_ENABLED=Screen-Space Reflections
+option.SSR_QUALITY=SSR Quality
+slider.SSR_STRENGTH=SSR Strength
+option.SSR_ROUGHNESS=Blurry Reflections
+option.ENV_REFLECTIONS=Sky Reflections
+
+# ---- Water --------------------------------------------------
+option.WATER_QUALITY=Water Quality
+slider.WAVE_STRENGTH=Wave Strength
+slider.WAVE_SPEED=Wave Speed
+option.WATER_FOAM=Shoreline Foam
+option.CAUSTICS=Underwater Caustics
+slider.WATER_CLARITY=Water Clarity
+option.RAIN_PUDDLES=Rain Puddles
+option.WET_SURFACES=Wet Surfaces
+
+# ---- Sky ----------------------------------------------------
+option.SKY_QUALITY=Sky Quality
+option.ATMOSPHERIC_SCATTERING=Atmospheric Scattering
+slider.RAYLEIGH_STRENGTH=Rayleigh Intensity
+slider.MIE_STRENGTH=Mie (Haze) Intensity
+option.SUN_DISK=Sun Disk
+option.MOON_PHASE=Moon Phases
+option.STARS_ENABLED=Stars
+slider.STARS_BRIGHTNESS=Star Brightness
+
+# ---- Clouds -------------------------------------------------
+option.CLOUDS_ENABLED=Enable Clouds
+option.CLOUD_TYPE=Cloud Type
+option.CLOUD_QUALITY=Cloud Quality
+slider.CLOUD_HEIGHT=Cloud Height
+slider.CLOUD_DENSITY=Cloud Density
+slider.CLOUD_SPEED=Cloud Speed
+slider.CLOUD_COVERAGE=Cloud Coverage
+option.CLOUD_SHADOWS=Cloud Shadows
+
+# ---- Volumetrics --------------------------------------------
+option.VOLUMETRIC_LIGHT=God Rays
+option.VOLUMETRIC_QUALITY=God Ray Quality
+slider.VOLUMETRIC_STRENGTH=God Ray Strength
+option.FOG_TYPE=Fog Type
+slider.FOG_DENSITY=Fog Density
+slider.FOG_START=Fog Start Distance
+
+# ---- Bloom --------------------------------------------------
+option.BLOOM_ENABLED=Bloom
+option.BLOOM_QUALITY=Bloom Quality
+slider.BLOOM_STRENGTH=Bloom Strength
+slider.BLOOM_RADIUS=Bloom Radius
+option.EMISSIVE_BLOOM=Emissive Block Bloom
+slider.EMISSIVE_BLOOM_STRENGTH=Emissive Bloom Strength
+
+# ---- DOF & Motion -------------------------------------------
+option.DOF_ENABLED=Depth of Field
+option.DOF_QUALITY=DOF Quality
+slider.DOF_STRENGTH=DOF Strength
+slider.DOF_FOCAL_DISTANCE=Focal Distance
+option.DOF_AUTOFOCUS=Auto Focus
+option.MOTION_BLUR=Motion Blur
+slider.MOTION_BLUR_STRENGTH=Motion Blur Strength
+
+# ---- TAA ----------------------------------------------------
+option.TAA_ENABLED=Temporal AA
+slider.TAA_STRENGTH=TAA Blend
+option.TAA_SHARPENING=TAA Sharpening
+slider.TAA_JITTER=Jitter Scale
+
+# ---- Color Grade --------------------------------------------
+slider.SATURATION=Saturation
+slider.CONTRAST=Contrast
+slider.BRIGHTNESS=Brightness
+slider.VIBRANCE=Vibrance
+slider.DAY_TEMPERATURE=Day Color Temp (K)
+slider.NIGHT_TEMPERATURE=Night Color Temp (K)
+slider.SUNSET_STRENGTH=Sunset Intensity
+
+# ---- Lens Effects -------------------------------------------
+option.SHARPENING=Output Sharpening
+slider.SHARPENING_STRENGTH=Sharpening Strength
+option.LENS_FLARE=Lens Flares
+slider.LENS_FLARE_STRENGTH=Lens Flare Strength
+option.VIGNETTE=Vignette
+slider.VIGNETTE_STRENGTH=Vignette Strength
+option.FILM_GRAIN=Film Grain
+slider.FILM_GRAIN_STRENGTH=Film Grain Strength
+option.CHROMATIC_ABERRATION=Chromatic Aberration
+slider.CHROMATIC_STRENGTH=Aberration Strength
+
+# ---- Animation ----------------------------------------------
+option.WAVING_LEAVES=Waving Leaves
+option.WAVING_GRASS=Waving Grass
+option.WAVING_WATER=Water Waves
+slider.WIND_STRENGTH=Wind Strength
+slider.WIND_SPEED=Wind Speed
+option.WIND_AFFECTED_BY_RAIN=Storm Wind Effect
+
+# ---- Special ------------------------------------------------
+option.AURORA=Aurora Borealis
+slider.AURORA_STRENGTH=Aurora Intensity
+option.NETHER_EFFECTS=Nether Enhancement
+option.END_EFFECTS=End Enhancement
+option.UNDERWATER_EFFECTS=Underwater Enhancement
+
+# ---- Performance --------------------------------------------
+option.HALF_RES_VOLUMETRICS=Half-Res God Rays
+option.HALF_RES_SSR=Half-Res Reflections
+option.RENDER_DISTANCE_FADE=Distance Fade
+slider.EFFECT_QUALITY_SCALE=Effect Resolution Scale
+option.AUTO_EXPOSURE_SPEED=Exposure Adapt Speed
